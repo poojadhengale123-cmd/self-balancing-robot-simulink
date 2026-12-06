@@ -69,7 +69,7 @@ $$F(t) = K_p e(t) + K_i \int e(t)\,dt + K_d \frac{de(t)}{dt}$$
 ### 2. 3D Multibody Explorer Visualization
 | Full Model Tree & Simulation | Robot Close-Up View |
 | :---: | :---: |
-| ![3D View 1](images/Fornt_view_of_balancing_robot.png.png) | ![3D View 2](images/SIde_view_of_Balancing_robot.png) |
+| ![3D View 1](images/Fornt_view_of_balancing_robot.png) | ![3D View 2](images/SIde_view_of_Balancing_robot.png) |
 
 ### Key Observations
 * **With PID Control:** After the 10 N step disturbance, the robot exhibits damped oscillations and quickly settles back upright near $\theta = 0^\circ$ with smooth corrective force.
