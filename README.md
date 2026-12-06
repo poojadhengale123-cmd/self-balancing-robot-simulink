@@ -64,12 +64,12 @@ $$F(t) = K_p e(t) + K_i \int e(t)\,dt + K_d \frac{de(t)}{dt}$$
 ## Visuals & Results
 
 ### 1. Simulink & Simscape Multibody Model
-![Simulink Block Diagram](images/simulink-model.png)
+![Simulink Block Diagram](images/Matlab_simulink_modeling_of_balancing_robot.png)
 
 ### 2. 3D Multibody Explorer Visualization
 | Full Model Tree & Simulation | Robot Close-Up View |
 | :---: | :---: |
-| ![3D View 1](images/3d-visualization-1.png) | ![3D View 2](images/3d-visualization-2.png) |
+| ![3D View 1](images/Fornt_view_of_balancing_robot.png.png) | ![3D View 2](images/SIde_view_of_Balancing_robot.png) |
 
 ### Key Observations
 * **With PID Control:** After the 10 N step disturbance, the robot exhibits damped oscillations and quickly settles back upright near $\theta = 0^\circ$ with smooth corrective force.
@@ -85,7 +85,7 @@ $$F(t) = K_p e(t) + K_i \int e(t)\,dt + K_d \frac{de(t)}{dt}$$
 ---
 
 ## Documentation
-* [Project Report (PDF)](docs/project-report.pdf) *(remove this line if you choose not to upload the PDF)*
+* [Project Report (PDF)](docs/Research_Paper.pdf) *(remove this line if you choose not to upload the PDF)*
 
 ## Authors
 * **Pooja Dhengale** — Department of Electronics & Telecommunication Engineering, Vidyalankar Institute of Technology, Mumbai
