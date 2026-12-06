@@ -1,0 +1,8 @@
+# Ignore MATLAB and Simulink source/cache files
+*.slx
+*.mdl
+*.slxc
+*.m
+*.mat
+*.mex*
+slprj/
