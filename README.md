@@ -67,7 +67,7 @@ $$F(t) = K_p e(t) + K_i \int e(t)\,dt + K_d \frac{de(t)}{dt}$$
 ![Simulink Block Diagram](images/Matlab_simulink_modeling_of_balancing_robot.png)
 
 ### 2. 3D Multibody Explorer Visualization
-| Full Model Tree & Simulation | Robot Close-Up View |
+| Robot Close-Up View | Full Model Tree & Simulation |
 | :---: | :---: |
 | ![3D View 1](images/Fornt_view_of_balancing_robot.png) | ![3D View 2](images/SIde_view_of_Balancing_robot.png) |
 
@@ -85,8 +85,8 @@ $$F(t) = K_p e(t) + K_i \int e(t)\,dt + K_d \frac{de(t)}{dt}$$
 ---
 
 ## Documentation
-* [Project Report (PDF)](docs/Research_Paper.pdf) *(remove this line if you choose not to upload the PDF)*
+* [Project Report (PDF)](docs/Research_Paper.pdf)
 
-## Authors
+## Created By
 * **Pooja Dhengale** — Department of Electronics & Telecommunication Engineering, Vidyalankar Institute of Technology, Mumbai
 * **Pooja Nagvekar** — Department of Electronics & Telecommunication Engineering, Vidyalankar Institute of Technology, Mumbai
