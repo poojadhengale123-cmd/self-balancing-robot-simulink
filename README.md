@@ -7,7 +7,6 @@
 ## Overview
 This project presents the modeling, control design, and 3D simulation of a two-wheeled **Self-Balancing Robot** modeled as an inverted pendulum using **MATLAB Simulink** and **Simscape Multibody**. Because an inverted pendulum is naturally unstable, a tuned **PID controller** is implemented to apply corrective force and stabilize the robot upright against external disturbances.
 
-> **Note:** This repository contains project documentation, mathematical modeling, and simulation visuals. Source simulation files (`.slx`/`.m`) are kept private.
 
 ---
 
